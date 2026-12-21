@@ -1,24 +1,9 @@
 Merging plugins...
-Merging object to master: LEVI FD_Sat_lvl_GiftCenturion
-Merging object to master: MISC FD_Sat_Misc_MiniAldruhn
-Merging object to master: LIGH FD_Sat_Light_MiniAshlander
-Merging object to master: MISC FD_Sat_Misc_MiniSolstheim
-Merging object to master: MISC FD_Sat_Misc_MiniBalmora
-Merging object to master: MISC FD_Sat_Misc_MiniGhostgate
-Merging object to master: MISC FD_Sat_Misc_MiniSadrithMora
-Merging object to master: MISC FD_Sat_Misc_MiniSeydaNeen
-Merging object to master: MISC FD_Sat_Misc_MiniVivec
-Merging object to master: MISC FD_Sat_Misc_MiniMournhold
-Merging object to master: CREA FD_Sat_Dwe_GiftCent
-Removed deleted MISC object: FD_Sat_Misc_MiniGhostgate
-Removed deleted MISC object: FD_Sat_Misc_MiniSadrithMora
-Removed deleted LIGH object: FD_Sat_Light_MiniAshlander
-Removed deleted LEVI object: FD_Sat_lvl_GiftCenturion
-Removed deleted MISC object: FD_Sat_Misc_MiniVivec
-Removed deleted MISC object: FD_Sat_Misc_MiniBalmora
-Removed deleted MISC object: FD_Sat_Misc_MiniAldruhn
-Removed deleted MISC object: FD_Sat_Misc_MiniMournhold
-Removed deleted MISC object: FD_Sat_Misc_MiniSolstheim
-Removed deleted MISC object: FD_Sat_Misc_MiniSeydaNeen
+Copying object to master: STAT FD_Sat_Furn_GluhweinSign02
+Copying object to master: STAT FD_Sat_Furn_GluhweinSign04
+Copying object to master: STAT FD_Sat_Furn_GluhweinSign03
+Copying object to master: STAT FD_Sat_Furn_GluhweinSign01
+Copying object to master: STAT FD_Glb_Ex_TelStall
+Copying object to master: STAT FD_Sat_Furn_GluhweinSign05
 Saving results...
 Finished!
